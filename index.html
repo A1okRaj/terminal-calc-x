@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Terminal Calc X</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body>
+
+<!-- Matrix Background -->
+
+<canvas id="matrix"></canvas>
+
+<!-- Terminal -->
+
+<div class="terminal">
+
+    <div class="top-bar">
+
+        <span class="red"></span>
+        <span class="yellow"></span>
+        <span class="green"></span>
+
+        <p>terminal-calc-x</p>
+
+    </div>
+
+    <div class="terminal-body"
+    id="terminalBody">
+
+        <div class="line">
+            <span class="prompt">></span>
+
+            <span>
+                Welcome to Terminal Calc X
+            </span>
+        </div>
+
+        <div class="line">
+            <span class="prompt">></span>
+
+            <span>
+                Type any math expression...
+            </span>
+        </div>
+
+    </div>
+
+    <!-- Input -->
+
+    <div class="input-line">
+
+        <span class="prompt">></span>
+
+        <input
+        type="text"
+        id="commandInput"
+        placeholder="Enter expression...">
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,216 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    height:100vh;
+
+    overflow:hidden;
+
+    background:#000;
+
+    font-family:
+    "Share Tech Mono",
+    monospace;
+
+    color:#00ff88;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* Matrix Background */
+
+#matrix{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:-1;
+}
+
+/* Terminal */
+
+.terminal{
+
+    width:900px;
+
+    height:550px;
+
+    background:
+    rgba(0,0,0,0.82);
+
+    border:
+    1px solid rgba(0,255,136,0.2);
+
+    border-radius:18px;
+
+    box-shadow:
+    0 0 30px rgba(0,255,136,0.15);
+
+    overflow:hidden;
+
+    backdrop-filter:blur(6px);
+}
+
+/* Top Bar */
+
+.top-bar{
+
+    height:55px;
+
+    background:
+    rgba(255,255,255,0.03);
+
+    display:flex;
+    align-items:center;
+
+    padding:0 20px;
+
+    gap:10px;
+
+    border-bottom:
+    1px solid rgba(0,255,136,0.1);
+}
+
+.top-bar p{
+
+    margin-left:15px;
+
+    color:#00ff88;
+}
+
+.red,
+.yellow,
+.green{
+
+    width:14px;
+    height:14px;
+
+    border-radius:50%;
+}
+
+.red{
+    background:#ff5f56;
+}
+
+.yellow{
+    background:#ffbd2e;
+}
+
+.green{
+    background:#27c93f;
+}
+
+/* Terminal Body */
+
+.terminal-body{
+
+    padding:25px;
+
+    height:430px;
+
+    overflow-y:auto;
+}
+
+/* Lines */
+
+.line{
+
+    display:flex;
+
+    gap:10px;
+
+    margin-bottom:18px;
+
+    font-size:20px;
+
+    word-break:break-word;
+}
+
+.prompt{
+
+    color:#00ff88;
+}
+
+/* Input */
+
+.input-line{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:20px;
+
+    border-top:
+    1px solid rgba(0,255,136,0.1);
+}
+
+.input-line input{
+
+    flex:1;
+
+    background:transparent;
+
+    border:none;
+    outline:none;
+
+    color:#00ff88;
+
+    font-size:22px;
+
+    font-family:
+    "Share Tech Mono",
+    monospace;
+}
+
+/* Blinking Cursor */
+
+.input-line input::placeholder{
+
+    color:
+    rgba(0,255,136,0.4);
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+
+    width:6px;
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#00ff88;
+}
+
+/* Responsive */
+
+@media(max-width:950px){
+
+    .terminal{
+
+        width:95%;
+        height:90vh;
+    }
+
+    .line{
+
+        font-size:16px;
+    }
+
+    .input-line input{
+
+        font-size:18px;
+    }
+}
